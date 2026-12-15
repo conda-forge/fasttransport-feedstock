@@ -23,7 +23,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - fastcore >=2.2.11
+    - fastcore >=2.3.21
     - httpx2 >=2.9.1
 
 tests:
