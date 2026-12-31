@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.10"
+  version: "0.0.12"
 
 package:
   name: fasttransport
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fasttransport/fasttransport-${{ version }}.tar.gz
-  sha256: 3c25aea4551b28e74d3c0ed724e54bc9167ab409b39767efd1ca7ebc806ece41
+  sha256: a1e1842131145a33473dfb3df34d58488bab7228e0de17ce0f243a63d38e6b31
 
 build:
   number: 0
